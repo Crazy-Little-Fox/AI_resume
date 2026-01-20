@@ -1,0 +1,47 @@
+.container {
+    display: flex;
+    align-items: center;
+    gap:1.8vw;
+    width: 100vw;
+    height: 7vh;
+    background-color: color-mix(in oklab,var(--white-color) 90%, transparent);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    position: fixed;
+    top:0;
+    left:0;
+    padding: 2vh 0 2vh 3vw;
+    .logo {
+        background: var(--theme-gradient);
+        width:5vw;
+        height: 100%;
+        font-size: 3vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 1.5vw;
+        aspect-ratio: 1/1;
+    }
+    .title {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        gap:0.5em;
+        :first-child {
+            width: fit-content;
+            font-size: 1em;
+                   /* 1. 还是把渐变赋给 background，而不是 color */
+            background: var(--theme-gradient);
+
+            /* 2. 关键：将背景裁剪到文字上 */
+            -webkit-background-clip: text;
+            background-clip: text;
+
+            /* 3. 关键：把文字原本的颜色设为透明，这样底下的背景渐变才能露出来 */
+            color: transparent;
+        }
+        :last-child {
+           color: var(--color-gray-500);
+           font-size: 14px;
+        }
+    }
+}

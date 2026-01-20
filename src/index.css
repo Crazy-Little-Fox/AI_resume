@@ -1,0 +1,45 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  --white-color:#fff;
+  --theme-gradient: linear-gradient(90deg, #f54a00 0%, #e93d83 100%);
+  --color-gray-500:oklch(55.1% 0.027 264.364);
+  --color-gray-600: oklch(44.6% 0.03 256.802);
+  --color-gray-300: oklch(87.2% 0.01 258.338);
+  --color-blue-400: oklch(70.7% 0.165 254.624);
+}
+* {
+    margin: 0;
+  padding: 0;
+
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+a {
+  /* 1. 去除下划线 */
+  text-decoration: none;
+  
+  /* 2. 继承父元素的颜色（不再是默认蓝色） */
+  color: inherit;
+  
+  /* 3. 去除点击时的蓝色外框（针对部分移动端浏览器） */
+  -webkit-tap-highlight-color: transparent;
+  
+  /* 4. 去除获得焦点时的虚线框 */
+  outline: none;
+}
+button {
+  width: 9vw;
+  height: 7vh;
+  background-image: var(--theme-gradient);
+  border-radius: 1vw;
+  border: none;
+  outline: none;
+  color: var(--white-color);
+   cursor: pointer;
+}

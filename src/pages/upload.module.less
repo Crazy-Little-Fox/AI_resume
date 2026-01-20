@@ -1,0 +1,86 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 100%;
+    margin-top: 3vh;
+    .discription {
+        text-align: center;
+        color:var(--color-gray-600);
+        font-weight: 300;
+        h1 {
+            /* 1. 还是把渐变赋给 background，而不是 color */
+            background: var(--theme-gradient);
+            /* 2. 关键：将背景裁剪到文字上 */
+            -webkit-background-clip: text;
+            background-clip: text;
+            /* 3. 关键：把文字原本的颜色设为透明，这样底下的背景渐变才能露出来 */
+            color: transparent;
+        }
+        p {
+            height: 3vh;
+            line-height: 3vh;
+            font-size: 1rem;
+            margin-bottom: 3vh;
+            margin-top: 1vh;
+        }
+        img {
+            width: auto;
+            height:100% ;
+        }
+    }
+        .card {
+    flex: 1; // 三个卡片等宽
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    border: 1px solid #f0f0f0; // 极浅的边框
+    transition: all 0.3s ease; // 为悬浮动画做准备
+
+    &:hover {
+        transform: translateY(-5px); // 向上微动
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); // 增加呼吸感阴影
+    }
+
+    h3 {
+        margin: 20px 0 10px;
+        font-size: 18px;
+        color: #333;
+    }
+
+    p {
+        font-size: 14px;
+        color: #666;
+        line-height: 1.6;
+        margin: 0; 
+    }
+    }
+            .iconBox {
+        width: 60px;
+        height: 60px;
+        border-radius: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+        // 具体的颜色方案
+        &.orange { background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); }
+        &.purple { background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%); }
+        &.blue   { background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%); }
+
+        img, svg {
+            width: 30px;
+            height: 30px;
+            filter: brightness(0) invert(1); // 如果图标是黑色的，这行可以让它变白
+        }
+        }
+        .servicesContainer {
+                display: flex;
+                justify-content: space-between;
+                gap: 20px; // 卡片之间的间距
+                padding: 40px 0;
+                width: 100%;
+                }
+}
